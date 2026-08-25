@@ -1,6 +1,6 @@
 # AI Model Building: Transformer-Based Sentiment Classification
 
-**Student:** [Your Name]  
+**Student:** Aman Pathak  
 **Course/Module:** AI Model Building  
 **Project:** Sentiment Classification of IMDb Movie Reviews  
 **Model:** DistilBERT  
